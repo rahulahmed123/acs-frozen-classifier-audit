@@ -1,6 +1,5 @@
 # Auditing a frozen classifier under temporal shift on ACS data
-[![DOI](https://zenodo.org)](https://doi.org)
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25861875.svg)](https://doi.org/10.5281/zenodo.25861875)
 
 Code for the paper "Auditing a frozen classifier under temporal shift on ACS data:
 conformal coverage, calibration and subgroup failure, 2014–2023".
