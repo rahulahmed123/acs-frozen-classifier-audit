@@ -1,0 +1,193 @@
+Scenario,Year,Contrast,Diff_pp,lo_pp,hi_pp
+Income|nominal,2015,"classwise minus marginal, frozen (Y1)",10.114107363286928,9.742260111940716,10.440291667467896
+Income|nominal,2015,structural gap: 0.90 minus same-year oracle marginal (Y1),9.695084611263315,9.141591906076343,10.242664603833845
+Income|nominal,2015,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),1.0459609212878918,0.9935010983720216,1.10504959222374
+Income|nominal,2015,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-1.107878688265207,-1.1594652977275965,-1.045142645476325
+Income|nominal,2015,"retrain expanding minus retrain previous year, classwise (Y1)",0.0,0.0,0.0
+Income|nominal,2015,previous-year classwise (m=5000) minus frozen classwise (Y1),-0.32074505986371404,-0.3654662878898765,-0.28211335749646793
+Income|nominal,2016,"classwise minus marginal, frozen (Y1)",10.097102402414027,9.741047964804206,10.389767690586517
+Income|nominal,2016,structural gap: 0.90 minus same-year oracle marginal (Y1),9.978058774040111,9.19979182206479,10.561780953788626
+Income|nominal,2016,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),0.7954721169034507,0.7559283671992106,0.8393959888662774
+Income|nominal,2016,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.1621017614871656,-0.19298745269006906,-0.13199355110561667
+Income|nominal,2016,"retrain expanding minus retrain previous year, classwise (Y1)",-0.23211729660722602,-0.3251154485009014,-0.1486448538644561
+Income|nominal,2016,previous-year classwise (m=5000) minus frozen classwise (Y1),0.27738016944561794,0.23037692691015438,0.31255235231147704
+Income|nominal,2017,"classwise minus marginal, frozen (Y1)",10.216408992456493,9.93813414432637,10.497966700278413
+Income|nominal,2017,structural gap: 0.90 minus same-year oracle marginal (Y1),9.971297936774803,9.132229139762496,10.691027971366715
+Income|nominal,2017,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),1.5267601706267953,1.445569199914746,1.6237827023250897
+Income|nominal,2017,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.4177888148201303,-0.44274876025251486,-0.3921025255292726
+Income|nominal,2017,"retrain expanding minus retrain previous year, classwise (Y1)",-0.20445888415863145,-0.3551296999759515,-0.08554190095307031
+Income|nominal,2017,previous-year classwise (m=5000) minus frozen classwise (Y1),0.7610725222197412,0.7141699013469033,0.8065816554127142
+Income|nominal,2018,"classwise minus marginal, frozen (Y1)",10.626904422768336,10.305539995605354,10.96855684904429
+Income|nominal,2018,structural gap: 0.90 minus same-year oracle marginal (Y1),9.555951063595868,8.765040774973325,10.156752493067621
+Income|nominal,2018,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),2.5714131251425743,2.4521999830178247,2.7211015954621347
+Income|nominal,2018,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.38626543005895186,-0.42451624863023146,-0.346653541018005
+Income|nominal,2018,"retrain expanding minus retrain previous year, classwise (Y1)",-0.4570614643996884,-0.5775256747209684,-0.33920862994700063
+Income|nominal,2018,previous-year classwise (m=5000) minus frozen classwise (Y1),1.267872275210502,1.2012910048478032,1.3304458232397232
+Income|nominal,2019,"classwise minus marginal, frozen (Y1)",10.660642942634135,10.343617118566229,10.977837523373655
+Income|nominal,2019,structural gap: 0.90 minus same-year oracle marginal (Y1),10.04342625593374,9.348800832108658,10.6385809351466
+Income|nominal,2019,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),3.1802213562103554,3.060031203080265,3.304231838746202
+Income|nominal,2019,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.5969458522769977,-0.6454189055492793,-0.5486580015786017
+Income|nominal,2019,"retrain expanding minus retrain previous year, classwise (Y1)",-0.7501559312890871,-0.8794776676450685,-0.6037624871931451
+Income|nominal,2019,previous-year classwise (m=5000) minus frozen classwise (Y1),1.9551255036159065,1.8634032614228944,2.0321203344233085
+Income|nominal,2021,"classwise minus marginal, frozen (Y1)",11.139145799837625,10.727083080736191,11.474712347509524
+Income|nominal,2021,structural gap: 0.90 minus same-year oracle marginal (Y1),8.81983607931316,8.06670730492916,9.624966860839645
+Income|nominal,2021,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),5.689468430468914,5.471412383016792,5.919146397322384
+Income|nominal,2021,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.31072878500518764,-0.3459095587754418,-0.2731279768978268
+Income|nominal,2021,"retrain expanding minus retrain previous year, classwise (Y1)",-1.0299431700600103,-1.1827128220941305,-0.8808182004644849
+Income|nominal,2021,previous-year classwise (m=5000) minus frozen classwise (Y1),3.101768573202368,2.981541421390927,3.223142411322153
+Income|nominal,2022,"classwise minus marginal, frozen (Y1)",11.525871172122493,11.203666783740015,11.894224470366892
+Income|nominal,2022,structural gap: 0.90 minus same-year oracle marginal (Y1),9.407892837211396,8.627568832631438,10.124586709828598
+Income|nominal,2022,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),6.459507977391111,6.231484313335115,6.714321448481454
+Income|nominal,2022,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.6128780640452858,-0.6614529210905989,-0.5668530515776771
+Income|nominal,2022,"retrain expanding minus retrain previous year, classwise (Y1)",-1.290541559812941,-1.4550755111263245,-1.1789595845857617
+Income|nominal,2022,previous-year classwise (m=5000) minus frozen classwise (Y1),3.736461004676417,3.6070839483143704,3.854141360957464
+Income|nominal,2023,"classwise minus marginal, frozen (Y1)",11.9110022220956,11.486721011702762,12.421916230048698
+Income|nominal,2023,structural gap: 0.90 minus same-year oracle marginal (Y1),9.545961897130784,8.854469880839988,10.228987911882118
+Income|nominal,2023,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),8.319971667908243,7.955596099130387,8.783675565136164
+Income|nominal,2023,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-1.299626919134944,-1.350132153168624,-1.2521660689110536
+Income|nominal,2023,"retrain expanding minus retrain previous year, classwise (Y1)",-2.1444647028659336,-2.3231375489379245,-1.957881542594272
+Income|nominal,2023,previous-year classwise (m=5000) minus frozen classwise (Y1),4.613269899151041,4.497427295547808,4.737574335327873
+Income|cpi_dh,2015,"classwise minus marginal, frozen (Y1)",8.924512032609544,8.620827787848954,9.240523089264835
+Income|cpi_dh,2015,structural gap: 0.90 minus same-year oracle marginal (Y1),8.876007711886091,8.267768529956692,9.440244678390318
+Income|cpi_dh,2015,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),0.5025687559354952,0.4552151010390143,0.5494231463321414
+Income|cpi_dh,2015,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.5585431592252221,-0.591984263400116,-0.5188812794615583
+Income|cpi_dh,2015,"retrain expanding minus retrain previous year, classwise (Y1)",0.0,0.0,0.0
+Income|cpi_dh,2015,previous-year classwise (m=5000) minus frozen classwise (Y1),-0.11091949517911814,-0.13893618913707745,-0.08414031473598317
+Income|cpi_dh,2016,"classwise minus marginal, frozen (Y1)",8.815526591190181,8.527309463063167,9.127858529096
+Income|cpi_dh,2016,structural gap: 0.90 minus same-year oracle marginal (Y1),9.262448904032217,8.690313115274098,9.762413624874737
+Income|cpi_dh,2016,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),0.2799352649336284,0.2563847393128746,0.3094068019384094
+Income|cpi_dh,2016,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),0.16676915361402145,0.1397550515100568,0.19298695728135695
+Income|cpi_dh,2016,"retrain expanding minus retrain previous year, classwise (Y1)",-0.3919703168109523,-0.5188724509974637,-0.28353920649232256
+Income|cpi_dh,2016,previous-year classwise (m=5000) minus frozen classwise (Y1),0.7799448197126746,0.7438098353602893,0.8247103271638245
+Income|cpi_dh,2017,"classwise minus marginal, frozen (Y1)",8.927213722763094,8.673342573832068,9.178587360856936
+Income|cpi_dh,2017,structural gap: 0.90 minus same-year oracle marginal (Y1),8.655438295117957,7.956075718820545,9.24336607050398
+Income|cpi_dh,2017,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),1.2954193775756018,1.2351540731920225,1.3744238571576664
+Income|cpi_dh,2017,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.48160470622098384,-0.5222142192462437,-0.4309134574279414
+Income|cpi_dh,2017,"retrain expanding minus retrain previous year, classwise (Y1)",-0.12239221140473155,-0.23184254922797937,-0.019567783910388388
+Income|cpi_dh,2017,previous-year classwise (m=5000) minus frozen classwise (Y1),0.5598516458043656,0.5198880844633186,0.5988453837090454
+Income|cpi_dh,2018,"classwise minus marginal, frozen (Y1)",8.913750535244114,8.611899396564889,9.168883453012652
+Income|cpi_dh,2018,structural gap: 0.90 minus same-year oracle marginal (Y1),8.472176156808498,7.6638454890120284,9.233518062789157
+Income|cpi_dh,2018,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),1.4471044750984263,1.3725779953689907,1.5367853477240734
+Income|cpi_dh,2018,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),0.9463494087294189,0.8877931954137855,0.9958419568570476
+Income|cpi_dh,2018,"retrain expanding minus retrain previous year, classwise (Y1)",-0.8554795331760179,-0.9986967144803305,-0.7287156182935106
+Income|cpi_dh,2018,previous-year classwise (m=5000) minus frozen classwise (Y1),1.7883986407077002,1.708764180334188,1.8681898313336824
+Income|cpi_dh,2019,"classwise minus marginal, frozen (Y1)",9.195471880864458,8.912489177188222,9.516072450022042
+Income|cpi_dh,2019,structural gap: 0.90 minus same-year oracle marginal (Y1),7.887808006291575,7.241958325466701,8.433712735616076
+Income|cpi_dh,2019,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),2.7706545433266117,2.652317459434923,2.9194441318256885
+Income|cpi_dh,2019,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),0.09797420994687167,0.05888804738638426,0.13358361407317218
+Income|cpi_dh,2019,"retrain expanding minus retrain previous year, classwise (Y1)",-0.23955099322857665,-0.3348545451007917,-0.1149375659305174
+Income|cpi_dh,2019,previous-year classwise (m=5000) minus frozen classwise (Y1),1.5914142156650657,1.51206666329988,1.6576377209841437
+Income|cpi_dh,2021,"classwise minus marginal, frozen (Y1)",9.074000152875328,8.807490969108814,9.372805216324396
+Income|cpi_dh,2021,structural gap: 0.90 minus same-year oracle marginal (Y1),7.652888771540156,6.842381366092655,8.376279867655603
+Income|cpi_dh,2021,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),3.166183275205725,3.0347192553751747,3.317535746371768
+Income|cpi_dh,2021,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.42781617398548466,-0.4684210517522089,-0.3854158590928242
+Income|cpi_dh,2021,"retrain expanding minus retrain previous year, classwise (Y1)",-0.7227605887398791,-0.8158569524906414,-0.5904401328270387
+Income|cpi_dh,2021,previous-year classwise (m=5000) minus frozen classwise (Y1),1.4067927605038055,1.3332400369649118,1.4859548662720663
+Income|cpi_dh,2022,"classwise minus marginal, frozen (Y1)",9.166448518421566,8.94299666138281,9.410436802660708
+Income|cpi_dh,2022,structural gap: 0.90 minus same-year oracle marginal (Y1),7.537930094012502,6.799166357242527,8.243360737454806
+Income|cpi_dh,2022,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),3.3088791712360677,3.1888041731779695,3.4562496857633653
+Income|cpi_dh,2022,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),0.3216651287164529,0.2941047668794772,0.3459452534333163
+Income|cpi_dh,2022,"retrain expanding minus retrain previous year, classwise (Y1)",-0.15115562273583238,-0.2600010123086677,-0.008692118906607323
+Income|cpi_dh,2022,previous-year classwise (m=5000) minus frozen classwise (Y1),2.2229165435184606,2.1200082810745107,2.308293557110948
+Income|cpi_dh,2023,"classwise minus marginal, frozen (Y1)",8.859873280358455,8.536270464730872,9.112969778539101
+Income|cpi_dh,2023,structural gap: 0.90 minus same-year oracle marginal (Y1),7.36746431000308,6.489662827121616,8.153526120421978
+Income|cpi_dh,2023,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),2.591754368892152,2.4753717528640715,2.726797163817697
+Income|cpi_dh,2023,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),0.5640891462731945,0.5201432356623248,0.6017403254494968
+Income|cpi_dh,2023,"retrain expanding minus retrain previous year, classwise (Y1)",-0.3325515454895456,-0.4246222404022046,-0.21305334320125907
+Income|cpi_dh,2023,previous-year classwise (m=5000) minus frozen classwise (Y1),1.803654566457813,1.6830237902704266,1.890606019101472
+PublicCoverage|nominal,2015,"classwise minus marginal, frozen (Y1)",25.6715958467021,23.531018758730333,28.14157360919312
+PublicCoverage|nominal,2015,structural gap: 0.90 minus same-year oracle marginal (Y1),22.734737339022715,20.320823318668516,24.981378068837746
+PublicCoverage|nominal,2015,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),4.331196857015785,3.788848084448816,4.855126760110005
+PublicCoverage|nominal,2015,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.9332881590746966,-1.0215605010447826,-0.8428944524460886
+PublicCoverage|nominal,2015,"retrain expanding minus retrain previous year, classwise (Y1)",0.0,0.0,0.0
+PublicCoverage|nominal,2015,previous-year classwise (m=5000) minus frozen classwise (Y1),0.3959130033268865,0.3464064698352304,0.4552753724575101
+PublicCoverage|nominal,2016,"classwise minus marginal, frozen (Y1)",26.687784145938487,24.35624208946068,29.19790697936796
+PublicCoverage|nominal,2016,structural gap: 0.90 minus same-year oracle marginal (Y1),21.48592746551321,19.086451398854766,23.1872526522551
+PublicCoverage|nominal,2016,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),7.352763098847626,6.519470136789053,8.247285924677744
+PublicCoverage|nominal,2016,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.7073549747947716,-0.7564009210262242,-0.6403117772040265
+PublicCoverage|nominal,2016,"retrain expanding minus retrain previous year, classwise (Y1)",-0.6722650775383698,-0.9665556496619184,-0.317650958161367
+PublicCoverage|nominal,2016,previous-year classwise (m=5000) minus frozen classwise (Y1),1.636908492189204,1.4609081429850113,1.7678805807973752
+PublicCoverage|nominal,2017,"classwise minus marginal, frozen (Y1)",26.689859145353388,24.523156635737795,29.074391853786924
+PublicCoverage|nominal,2017,structural gap: 0.90 minus same-year oracle marginal (Y1),22.403638836777784,20.02237019772311,24.377643695010455
+PublicCoverage|nominal,2017,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),7.003933092013003,6.245472319385002,7.730658355974866
+PublicCoverage|nominal,2017,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),0.19149909332588644,0.15370779230403225,0.23044511831616873
+PublicCoverage|nominal,2017,"retrain expanding minus retrain previous year, classwise (Y1)",-0.8532867972848912,-1.2975577205669473,-0.357909930215328
+PublicCoverage|nominal,2017,previous-year classwise (m=5000) minus frozen classwise (Y1),2.649381848674748,2.4281332654724377,2.836185556813101
+PublicCoverage|nominal,2018,"classwise minus marginal, frozen (Y1)",26.954894510434848,24.901296736520145,28.705306721548812
+PublicCoverage|nominal,2018,structural gap: 0.90 minus same-year oracle marginal (Y1),21.6652502483211,19.3745136630761,23.44469212372159
+PublicCoverage|nominal,2018,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),8.258756187169947,7.49970975663584,8.869791571927081
+PublicCoverage|nominal,2018,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.016014632117256067,-0.04743922444598869,0.006491526299374483
+PublicCoverage|nominal,2018,"retrain expanding minus retrain previous year, classwise (Y1)",-1.1159415328792055,-1.5042618519665398,-0.6573020550199946
+PublicCoverage|nominal,2018,previous-year classwise (m=5000) minus frozen classwise (Y1),2.9603258823126644,2.73448574364278,3.1744314631526476
+PublicCoverage|nominal,2019,"classwise minus marginal, frozen (Y1)",26.291681934774637,24.428615825927004,28.32935891477733
+PublicCoverage|nominal,2019,structural gap: 0.90 minus same-year oracle marginal (Y1),21.30494997514414,19.31100958868493,23.095851911293614
+PublicCoverage|nominal,2019,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),8.312354898435926,7.578484673381231,9.07440320765568
+PublicCoverage|nominal,2019,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.08603242354322527,-0.10971030449911823,-0.05538182867332073
+PublicCoverage|nominal,2019,"retrain expanding minus retrain previous year, classwise (Y1)",-1.001969585928908,-1.5206541829301283,-0.51167306059022
+PublicCoverage|nominal,2019,previous-year classwise (m=5000) minus frozen classwise (Y1),3.26149688530597,3.012024620656983,3.4973588848909554
+PublicCoverage|nominal,2021,"classwise minus marginal, frozen (Y1)",26.95913878921171,25.049684477082145,28.895008675839097
+PublicCoverage|nominal,2021,structural gap: 0.90 minus same-year oracle marginal (Y1),20.233952991702296,17.896708926059027,22.38196304846788
+PublicCoverage|nominal,2021,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),10.442051175446675,9.490850955803369,11.578892678692139
+PublicCoverage|nominal,2021,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.1632211674217232,-0.19738261656600614,-0.1335242677829354
+PublicCoverage|nominal,2021,"retrain expanding minus retrain previous year, classwise (Y1)",-0.4040871733891671,-1.2704990621087884,0.27190824622779924
+PublicCoverage|nominal,2021,previous-year classwise (m=5000) minus frozen classwise (Y1),3.5330267602521337,3.2517449655552215,3.810893481475471
+PublicCoverage|nominal,2022,"classwise minus marginal, frozen (Y1)",27.09341500765696,25.259245607706312,28.78636498520951
+PublicCoverage|nominal,2022,structural gap: 0.90 minus same-year oracle marginal (Y1),18.48811082146058,16.269951044144104,21.295254982750503
+PublicCoverage|nominal,2022,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),13.363854466951874,12.230952803239862,14.439938446071103
+PublicCoverage|nominal,2022,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-1.073351426385405,-1.1784220620242827,-0.976962282344914
+PublicCoverage|nominal,2022,"retrain expanding minus retrain previous year, classwise (Y1)",-0.8851454823889826,-1.6485040998345166,-0.29892272809952497
+PublicCoverage|nominal,2022,previous-year classwise (m=5000) minus frozen classwise (Y1),3.6730985196528843,3.400308933662158,3.98496309704566
+PublicCoverage|nominal,2023,"classwise minus marginal, frozen (Y1)",27.19421450557332,25.284831379757055,29.09153506861487
+PublicCoverage|nominal,2023,structural gap: 0.90 minus same-year oracle marginal (Y1),18.360458362592958,16.166156888557243,21.155861195821323
+PublicCoverage|nominal,2023,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),14.27369478167584,13.14194766199843,15.37645482242211
+PublicCoverage|nominal,2023,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.06918039217930216,-0.10713908679130135,-0.03804396336686337
+PublicCoverage|nominal,2023,"retrain expanding minus retrain previous year, classwise (Y1)",-1.2650788432995719,-2.258060667487098,-0.48091543403631626
+PublicCoverage|nominal,2023,previous-year classwise (m=5000) minus frozen classwise (Y1),5.13263405353176,4.730925912550401,5.592836320522131
+Employment|nominal,2015,"classwise minus marginal, frozen (Y1)",-1.9687869756017107,-2.038538482549105,-1.917240963884422
+Employment|nominal,2015,structural gap: 0.90 minus same-year oracle marginal (Y1),-1.622275791332084,-2.056098094974072,-1.1460870436786577
+Employment|nominal,2015,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),-0.13862405440008274,-0.15600332945735151,-0.1169018359576199
+Employment|nominal,2015,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.18802425367899778,-0.2127613291399888,-0.15693082420847743
+Employment|nominal,2015,"retrain expanding minus retrain previous year, classwise (Y1)",0.0,0.0,0.0
+Employment|nominal,2015,previous-year classwise (m=5000) minus frozen classwise (Y1),-0.0035945901418421577,-0.02503506276813172,0.018097768498396498
+Employment|nominal,2016,"classwise minus marginal, frozen (Y1)",-1.983200255035844,-2.087652241004634,-1.8972824134298372
+Employment|nominal,2016,structural gap: 0.90 minus same-year oracle marginal (Y1),-1.4807157915382008,-2.034049268886676,-0.8738939325473528
+Employment|nominal,2016,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),-0.00820423544815041,-0.02841937624152413,0.012514381811921103
+Employment|nominal,2016,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.11345453730877697,-0.13635396280628237,-0.0910211946490272
+Employment|nominal,2016,"retrain expanding minus retrain previous year, classwise (Y1)",-0.019275965095677527,-0.09702211430023533,0.05122393253034373
+Employment|nominal,2016,previous-year classwise (m=5000) minus frozen classwise (Y1),0.5263821237665223,0.491310389527799,0.5647808384942399
+Employment|nominal,2017,"classwise minus marginal, frozen (Y1)",-1.9801907502991933,-2.0629257353572465,-1.8991356959672623
+Employment|nominal,2017,structural gap: 0.90 minus same-year oracle marginal (Y1),-1.2492279238638382,-1.7722651331470851,-0.7805807695755166
+Employment|nominal,2017,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),-0.41517489847699984,-0.45837735042505684,-0.3795139080106072
+Employment|nominal,2017,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),0.20230057899087717,0.16192247652252856,0.23222095004747667
+Employment|nominal,2017,"retrain expanding minus retrain previous year, classwise (Y1)",-0.1299569012988333,-0.16982350904934773,-0.08037735732366603
+Employment|nominal,2017,previous-year classwise (m=5000) minus frozen classwise (Y1),0.2321602948626711,0.18056793639637275,0.2660185304545984
+Employment|nominal,2018,"classwise minus marginal, frozen (Y1)",-2.10152758711335,-2.196631986306067,-2.0189403809797404
+Employment|nominal,2018,structural gap: 0.90 minus same-year oracle marginal (Y1),-0.9214190357936358,-1.3915210506545004,-0.37553678113716044
+Employment|nominal,2018,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),-0.557098357669572,-0.5968442259710349,-0.5229727253262018
+Employment|nominal,2018,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.02528559431373978,-0.045598869385257146,-0.002674724818255705
+Employment|nominal,2018,"retrain expanding minus retrain previous year, classwise (Y1)",0.09857756228641712,0.030331695518952262,0.16884777305725265
+Employment|nominal,2018,previous-year classwise (m=5000) minus frozen classwise (Y1),0.5765692087507546,0.5396112757231436,0.6161636646071408
+Employment|nominal,2019,"classwise minus marginal, frozen (Y1)",-2.1361835064071077,-2.2466769423321007,-2.0340255247493113
+Employment|nominal,2019,structural gap: 0.90 minus same-year oracle marginal (Y1),-0.47894150449916406,-0.9030638961691023,0.1109249336690215
+Employment|nominal,2019,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),-0.449871662606216,-0.5002192932909701,-0.4063823574901019
+Employment|nominal,2019,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.8543264113690219,-0.903172937552803,-0.8072399238732634
+Employment|nominal,2019,"retrain expanding minus retrain previous year, classwise (Y1)",-0.2559949090278013,-0.34239615837329235,-0.1766567542040587
+Employment|nominal,2019,previous-year classwise (m=5000) minus frozen classwise (Y1),0.4409765410315125,0.4192362673582678,0.46889479007077234
+Employment|nominal,2021,"classwise minus marginal, frozen (Y1)",-2.1544487968662596,-2.284644824083549,-2.059872571295047
+Employment|nominal,2021,structural gap: 0.90 minus same-year oracle marginal (Y1),-0.6543386980415455,-0.980952722260038,-0.21544162744870793
+Employment|nominal,2021,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),0.13572831373446226,0.1144702215570867,0.15747122027568003
+Employment|nominal,2021,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.3111690534808198,-0.3314739298529973,-0.2863621542146505
+Employment|nominal,2021,"retrain expanding minus retrain previous year, classwise (Y1)",-0.9498026285938987,-1.022302810474561,-0.8933253521204402
+Employment|nominal,2021,previous-year classwise (m=5000) minus frozen classwise (Y1),1.4591872230372394,1.3886686091049327,1.5627276046321836
+Employment|nominal,2022,"classwise minus marginal, frozen (Y1)",-2.3922247174465228,-2.4761051671933907,-2.3242236441246926
+Employment|nominal,2022,structural gap: 0.90 minus same-year oracle marginal (Y1),0.33921707836107595,-0.14995606321922345,0.8366775544746312
+Employment|nominal,2022,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),-0.3970162905246766,-0.4378075545335461,-0.36486779360723004
+Employment|nominal,2022,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),-0.17208938028693277,-0.20844167354470144,-0.1480203242608344
+Employment|nominal,2022,"retrain expanding minus retrain previous year, classwise (Y1)",-1.222987151640098,-1.3311129730618754,-1.1400408599159992
+Employment|nominal,2022,previous-year classwise (m=5000) minus frozen classwise (Y1),2.287228951146769,2.224384680167981,2.3522885325568548
+Employment|nominal,2023,"classwise minus marginal, frozen (Y1)",-2.3899398674450234,-2.496268952217769,-2.304448351911878
+Employment|nominal,2023,structural gap: 0.90 minus same-year oracle marginal (Y1),0.23117570320012604,-0.28443737337588954,0.8883751691367947
+Employment|nominal,2023,shift-induced gap: same-year oracle marginal minus frozen marginal (Y1),0.0023317365575925564,-0.008721205228166273,0.013596594669581774
+Employment|nominal,2023,previous-year classwise (m=5000) minus same-year oracle classwise (m=25000) (Y1),0.13051029543144077,0.10303065437302167,0.16725172288716142
+Employment|nominal,2023,"retrain expanding minus retrain previous year, classwise (Y1)",-1.4528376421015676,-1.554818401599616,-1.3725269934429707
+Employment|nominal,2023,previous-year classwise (m=5000) minus frozen classwise (Y1),2.6647061405433825,2.581089332643743,2.776519414544515

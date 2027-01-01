@@ -1,0 +1,61 @@
+check frozen_marginal m=0: 0.7213 (Step 6 0.721) -> match
+check frozen_classwise m=0: 0.8405 (Step 6 0.840) -> match
+check retrain_lag_classwise m=0: 0.8878 (Step 6 0.888) -> match
+check retrain_expanding_classwise m=0: 0.8664 (Step 6 0.866) -> match
+check qupdate_classwise m=1000: 0.8957 (Step 6 0.896) -> match
+check qupdate_classwise m=25000: 0.8899 (Step 6 0.890) -> match
+
+=== A. Policy arms from origins 2014 / 2016 / 2018 (positive-class coverage, 2023) ===
+frozen class-wise                  new 0.840 / 0.852 / 0.863 | paper 0.840 / 0.852 / 0.863
+update class-wise m=1000           new 0.896 / 0.894 / 0.893 | paper 0.896 / 0.899 / 0.901
+update class-wise m=25000          new 0.890 / 0.890 / 0.889 | paper 0.890 / 0.888 / 0.887
+retrain previous year              new 0.888 / 0.888 / 0.888 | paper 0.888 from every origin
+retrain all earlier years          new 0.866 / 0.874 / 0.877 | paper 0.866 / 0.874 / 0.877
+oracle class-wise m=25000          new 0.900 / 0.899 / 0.899 | paper 0.897 to 0.906
+oracle marginal m=25000            new 0.808 / 0.817 / 0.831 | paper 0.81 to 0.83
+update marginal m=25000            new 0.792 / 0.803 / 0.821 | paper 0.79 to 0.83
+intercept update marginal m=25000  new 0.875 / 0.876 / 0.875 | paper 0.872 to 0.884
+m=1000 minus m=25000 (pp): [0.6, 0.5, 0.3] | paper 0.6 to 1.4
+
+=== B. Oracle thresholds (mean over later years) ===
+                           Cov_Y1  Cov_Y0
+Oracle    Model    Origin                
+classwise lgbm     2014     0.900   0.900
+                   2016     0.900   0.900
+                   2018     0.900   0.900
+          logistic 2014     0.900   0.900
+                   2016     0.900   0.900
+                   2018     0.900   0.900
+          xgb      2014     0.900   0.900
+                   2016     0.900   0.900
+                   2018     0.900   0.900
+marginal  lgbm     2014     0.806   0.961
+                   2016     0.822   0.955
+                   2018     0.838   0.948
+          logistic 2014     0.804   0.962
+                   2016     0.821   0.955
+                   2018     0.837   0.948
+          xgb      2014     0.804   0.962
+                   2016     0.821   0.955
+                   2018     0.837   0.948
+marginal oracle positive 0.804 to 0.838 (paper 0.80 to 0.84) | negative 0.948 to 0.962 (paper 0.945 to 0.961)
+positive below negative in every (origin, model, seed, year): True
+
+=== C. Alpha sweep ===
+                classwise>=marginal  grpcls>=classwise
+Model    Alpha                                        
+lgbm     0.05                   1.0                1.0
+         0.10                   1.0                1.0
+         0.20                   1.0                1.0
+logistic 0.05                   1.0                1.0
+         0.10                   1.0                1.0
+         0.20                   1.0                1.0
+xgb      0.05                   1.0                1.0
+         0.10                   1.0                1.0
+         0.20                   1.0                1.0 
+(paper: 1.0 everywhere)
+LightGBM alpha 0.05, 2023, Cov_Y1 minus 0.95 (pp): marginal -11.9 (paper -11.9) | class-wise -3.8 (paper -3.9)
+
+=== D. ECE on the constant-dollar label ===
+trained on nominal: peak 0.051 in 2022 (paper peak 0.052 in 2022)
+trained on constant_dollar: peak 0.041 in 2022 (paper peak 0.041)

@@ -1,0 +1,91 @@
+Scenario,Year,Contrast,Diff_pp,Lo,Hi,CI_excludes_0
+Income|nominal,2018,frozen classwise - frozen marginal,10.626904422768336,10.25243390517908,10.942751190290489,True
+Income|nominal,2018,qupdate classwise (m=1000) - frozen classwise,2.0015145231956355,1.9001293850877354,2.105220697435792,True
+Income|nominal,2018,qupdate classwise (m=5000) - frozen classwise,1.267872275210502,1.2005087228324576,1.3358305623098836,True
+Income|nominal,2018,qupdate marginal (m=5000) - frozen marginal,1.5321926329264546,1.439746002734548,1.619883962598156,True
+Income|nominal,2018,intercept marginal (m=5000) - qupdate marginal (m=5000),3.4825018480789116,3.333589979873235,3.6239911756432917,True
+Income|nominal,2018,oracle classwise (m=5000) - qupdate classwise (m=5000),0.3797676465431721,0.3498516936607332,0.4091718304375583,True
+Income|nominal,2018,retrain_lag classwise - frozen classwise,1.4460090510791002,1.2915623307479054,1.5903601532025744,True
+Income|nominal,2018,retrain_expanding classwise - frozen classwise,0.9889475866794117,0.8695051076562466,1.097743873180589,True
+Income|nominal,2018,retrain_expanding classwise - retrain_lag classwise,-0.4570614643996884,-0.582571144197041,-0.31462674432402926,True
+Income|nominal,2023,frozen classwise - frozen marginal,11.9110022220956,11.481173946437508,12.39362539190862,True
+Income|nominal,2023,qupdate classwise (m=1000) - frozen classwise,5.523047119822245,5.372455685975971,5.677993890978947,True
+Income|nominal,2023,qupdate classwise (m=5000) - frozen classwise,4.613269899151041,4.482122548588016,4.752426612149042,True
+Income|nominal,2023,qupdate marginal (m=5000) - frozen marginal,6.663153096689644,6.39015205367879,7.028696215707281,True
+Income|nominal,2023,intercept marginal (m=5000) - qupdate marginal (m=5000),8.131303059654726,7.826828675659587,8.403684396748039,True
+Income|nominal,2023,oracle classwise (m=5000) - qupdate classwise (m=5000),1.1494875080157563,1.1079226501512995,1.1976696929718476,True
+Income|nominal,2023,retrain_lag classwise - frozen classwise,4.734772947410404,4.560254210257698,4.9127599602345615,True
+Income|nominal,2023,retrain_expanding classwise - frozen classwise,2.5903082445444703,2.4391417447475634,2.7238503893359565,True
+Income|nominal,2023,retrain_expanding classwise - retrain_lag classwise,-2.1444647028659336,-2.3497873615298475,-1.9860957341097334,True
+Income|cpi_dh,2018,frozen classwise - frozen marginal,8.913750535244114,8.609249235976012,9.183907324154168,True
+Income|cpi_dh,2018,qupdate classwise (m=1000) - frozen classwise,0.6723577161702909,0.6308550500619975,0.7149275593427479,True
+Income|cpi_dh,2018,qupdate classwise (m=5000) - frozen classwise,1.7883986407077002,1.697440381617421,1.879393183941652,True
+Income|cpi_dh,2018,qupdate marginal (m=5000) - frozen marginal,1.4343631278299407,1.3592950509051458,1.5205930764336948,True
+Income|cpi_dh,2018,intercept marginal (m=5000) - qupdate marginal (m=5000),3.1269189070998515,3.00542457762125,3.2379317462119888,True
+Income|cpi_dh,2018,oracle classwise (m=5000) - qupdate classwise (m=5000),-0.5450265502378593,-0.571687937662928,-0.5169677897048786,True
+Income|cpi_dh,2018,retrain_lag classwise - frozen classwise,1.3110064411504752,1.185964492660434,1.4253632643860603,True
+Income|cpi_dh,2018,retrain_expanding classwise - frozen classwise,0.4555269079744573,0.3421548301082633,0.5709856844833171,True
+Income|cpi_dh,2018,retrain_expanding classwise - retrain_lag classwise,-0.8554795331760179,-0.9820818763797939,-0.7190322098122529,True
+Income|cpi_dh,2023,frozen classwise - frozen marginal,8.859873280358455,8.549980193816463,9.117836485750525,True
+Income|cpi_dh,2023,qupdate classwise (m=1000) - frozen classwise,1.244092834389332,1.1557494507446922,1.3076856475139476,True
+Income|cpi_dh,2023,qupdate classwise (m=5000) - frozen classwise,1.803654566457813,1.6884253852352358,1.8885962762996735,True
+Income|cpi_dh,2023,qupdate marginal (m=5000) - frozen marginal,2.7279728357895494,2.5996983641385882,2.8456298996339267,True
+Income|cpi_dh,2023,intercept marginal (m=5000) - qupdate marginal (m=5000),4.224279763363315,4.043463807225206,4.3600513951470266,True
+Income|cpi_dh,2023,oracle classwise (m=5000) - qupdate classwise (m=5000),-0.9749144698230738,-1.017918898201091,-0.9233815058748396,True
+Income|cpi_dh,2023,retrain_lag classwise - frozen classwise,1.611999859978297,1.3908440356925664,1.7658091717232733,True
+Income|cpi_dh,2023,retrain_expanding classwise - frozen classwise,1.2794483144887514,1.0839709023143747,1.436191513602123,True
+Income|cpi_dh,2023,retrain_expanding classwise - retrain_lag classwise,-0.3325515454895456,-0.4209064882988339,-0.22351861533004896,True
+PublicCoverage|nominal,2018,frozen classwise - frozen marginal,26.954894510434848,24.926541583961104,28.880594993071007,True
+PublicCoverage|nominal,2018,qupdate classwise (m=1000) - frozen classwise,3.0856125697463432,2.836354658668631,3.326376360805196,True
+PublicCoverage|nominal,2018,qupdate classwise (m=5000) - frozen classwise,2.9603258823126644,2.7276006758844193,3.1839817584419814,True
+PublicCoverage|nominal,2018,qupdate marginal (m=5000) - frozen marginal,8.23674391538013,7.362029140741425,8.995592708100446,True
+PublicCoverage|nominal,2018,intercept marginal (m=5000) - qupdate marginal (m=5000),2.3914010885564663,2.138428398161432,2.6132496874065843,True
+PublicCoverage|nominal,2018,oracle classwise (m=5000) - qupdate classwise (m=5000),0.49850841005278923,0.4434409557295582,0.5564382036673997,True
+PublicCoverage|nominal,2018,retrain_lag classwise - frozen classwise,3.1367313638905103,1.867313156398812,4.194937412050881,True
+PublicCoverage|nominal,2018,retrain_expanding classwise - frozen classwise,2.020789831011305,1.1067860100929714,2.7947093424472005,True
+PublicCoverage|nominal,2018,retrain_expanding classwise - retrain_lag classwise,-1.1159415328792055,-1.49948840161774,-0.6164623186084336,True
+PublicCoverage|nominal,2023,frozen classwise - frozen marginal,27.19421450557332,25.28281808975369,29.126152568854017,True
+PublicCoverage|nominal,2023,qupdate classwise (m=1000) - frozen classwise,5.760192849814228,5.279090009622737,6.303051869457231,True
+PublicCoverage|nominal,2023,qupdate classwise (m=5000) - frozen classwise,5.13263405353176,4.720603396221546,5.5908495757258665,True
+PublicCoverage|nominal,2023,qupdate marginal (m=5000) - frozen marginal,12.013866061022615,11.016614049094894,13.025752170207564,True
+PublicCoverage|nominal,2023,intercept marginal (m=5000) - qupdate marginal (m=5000),3.4384245285838166,3.161491498658691,3.6995569253392406,True
+PublicCoverage|nominal,2023,oracle classwise (m=5000) - qupdate classwise (m=5000),0.5547260036214752,0.5017897008172495,0.6297815234396933,True
+PublicCoverage|nominal,2023,retrain_lag classwise - frozen classwise,5.239617886421821,3.525591199122548,6.910197312493484,True
+PublicCoverage|nominal,2023,retrain_expanding classwise - frozen classwise,3.9745390431222494,2.761826310466907,5.040472602921725,True
+PublicCoverage|nominal,2023,retrain_expanding classwise - retrain_lag classwise,-1.2650788432995719,-2.240288987196433,-0.4472397394537689,True
+PublicCoverage|real_pincp,2018,frozen classwise - frozen marginal,27.059870605552316,24.90033511544485,29.158029822861366,True
+PublicCoverage|real_pincp,2018,qupdate classwise (m=1000) - frozen classwise,1.4589395132304173,1.3242914343828136,1.6070931362493701,True
+PublicCoverage|real_pincp,2018,qupdate classwise (m=5000) - frozen classwise,1.0648227387350384,0.9625124664998203,1.1849225017680958,True
+PublicCoverage|real_pincp,2018,qupdate marginal (m=5000) - frozen marginal,7.423179178219752,6.604520958809704,8.137156085359623,True
+PublicCoverage|real_pincp,2018,intercept marginal (m=5000) - qupdate marginal (m=5000),1.547256358470528,1.3788885295523656,1.6902260649802936,True
+PublicCoverage|real_pincp,2018,oracle classwise (m=5000) - qupdate classwise (m=5000),0.35042771940363426,0.30607927592892825,0.3937173497842822,True
+PublicCoverage|real_pincp,2018,retrain_lag classwise - frozen classwise,2.4349889889204612,1.2762379300729094,3.361597657558095,True
+PublicCoverage|real_pincp,2018,retrain_expanding classwise - frozen classwise,0.9835803694702161,0.1265834365631724,1.686212743054932,True
+PublicCoverage|real_pincp,2018,retrain_expanding classwise - retrain_lag classwise,-1.4514086194502451,-1.8190358108503295,-1.0359677269872092,True
+PublicCoverage|real_pincp,2023,frozen classwise - frozen marginal,27.967207562581553,25.571530351591644,30.04246551256089,True
+PublicCoverage|real_pincp,2023,qupdate classwise (m=1000) - frozen classwise,2.8718285867973536,2.4921409903493394,3.397921069966077,True
+PublicCoverage|real_pincp,2023,qupdate classwise (m=5000) - frozen classwise,1.916146191315793,1.6726465157910586,2.2687084724513693,True
+PublicCoverage|real_pincp,2023,qupdate marginal (m=5000) - frozen marginal,10.119833846337745,9.058633812890003,11.189883714833071,True
+PublicCoverage|real_pincp,2023,intercept marginal (m=5000) - qupdate marginal (m=5000),3.1037265038998285,2.796232876191833,3.396446100276775,True
+PublicCoverage|real_pincp,2023,oracle classwise (m=5000) - qupdate classwise (m=5000),-0.19235408563492706,-0.23677419393536736,-0.1622010887025313,True
+PublicCoverage|real_pincp,2023,retrain_lag classwise - frozen classwise,2.6337546942394097,1.237387374340594,4.336048540416491,True
+PublicCoverage|real_pincp,2023,retrain_expanding classwise - frozen classwise,1.6854436243014748,0.6354267277438367,2.5336600383890455,True
+PublicCoverage|real_pincp,2023,retrain_expanding classwise - retrain_lag classwise,-0.9483110699379349,-1.941922042136896,-0.2523783567375941,True
+Employment|nominal,2018,frozen classwise - frozen marginal,-2.10152758711335,-2.1957333310039737,-2.0225682079822405,True
+Employment|nominal,2018,qupdate classwise (m=1000) - frozen classwise,0.6728101177089107,0.6378887971160139,0.7197956518722998,True
+Employment|nominal,2018,qupdate classwise (m=5000) - frozen classwise,0.5765692087507546,0.5369027258880785,0.6208514450856278,True
+Employment|nominal,2018,qupdate marginal (m=5000) - frozen marginal,-0.4146099249350166,-0.44963142710724074,-0.3822148039391527,True
+Employment|nominal,2018,intercept marginal (m=5000) - qupdate marginal (m=5000),1.0110406869761057,0.9647453670439349,1.0566151370031294,True
+Employment|nominal,2018,oracle classwise (m=5000) - qupdate classwise (m=5000),0.16875899048410803,0.1487056811697554,0.19254827293303045,True
+Employment|nominal,2018,retrain_lag classwise - frozen classwise,0.18839267459180853,0.11615428498500141,0.24861628120473628,True
+Employment|nominal,2018,retrain_expanding classwise - frozen classwise,0.28697023687822565,0.21077214375498948,0.3589619319536305,True
+Employment|nominal,2018,retrain_expanding classwise - retrain_lag classwise,0.09857756228641712,0.03410518404031504,0.17109904035268597,True
+Employment|nominal,2023,frozen classwise - frozen marginal,-2.3899398674450234,-2.488210826904876,-2.2985799148089985,True
+Employment|nominal,2023,qupdate classwise (m=1000) - frozen classwise,1.8401147054090017,1.7680465961181855,1.9189330629080608,True
+Employment|nominal,2023,qupdate classwise (m=5000) - frozen classwise,2.6647061405433825,2.577657876348924,2.7631961019618414,True
+Employment|nominal,2023,qupdate marginal (m=5000) - frozen marginal,0.1897613717830593,0.16337166438546352,0.2154553857752675,True
+Employment|nominal,2023,intercept marginal (m=5000) - qupdate marginal (m=5000),1.7280428389588876,1.645643156141417,1.8136967344964505,True
+Employment|nominal,2023,oracle classwise (m=5000) - qupdate classwise (m=5000),0.035140964330238056,0.02085033601021108,0.05243927647941153,True
+Employment|nominal,2023,retrain_lag classwise - frozen classwise,2.316785907621177,2.21480083922055,2.416445921997626,True
+Employment|nominal,2023,retrain_expanding classwise - frozen classwise,0.8639482655196096,0.7881868255019153,0.9363981815449498,True
+Employment|nominal,2023,retrain_expanding classwise - retrain_lag classwise,-1.4528376421015676,-1.5464429099113222,-1.3581297391839795,True

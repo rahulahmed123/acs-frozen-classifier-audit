@@ -1,0 +1,41 @@
+Scenario,Source,Year,Cells,Min_cell_n,Min_cell,Below_MIN_CELL,Below_MIN_EVAL_CELL
+Income|nominal,2014 calibration split,2014,12,255,AmInd x class 1,0,1
+Income|nominal,evaluation sample (= calibration set of lag arms for the next year),2014,12,262,AmInd x class 1,0,1
+Income|nominal,evaluation sample (= calibration set of lag arms for the next year),2015,12,415,AmInd x class 1,0,0
+Income|nominal,evaluation sample (= calibration set of lag arms for the next year),2016,12,439,AmInd x class 1,0,0
+Income|nominal,evaluation sample (= calibration set of lag arms for the next year),2017,12,493,AmInd x class 1,0,0
+Income|nominal,evaluation sample (= calibration set of lag arms for the next year),2018,12,462,AmInd x class 1,0,0
+Income|nominal,evaluation sample (= calibration set of lag arms for the next year),2019,12,487,AmInd x class 1,0,0
+Income|nominal,evaluation sample (= calibration set of lag arms for the next year),2021,12,729,AmInd x class 1,0,0
+Income|nominal,evaluation sample (= calibration set of lag arms for the next year),2022,12,801,AmInd x class 1,0,0
+Income|nominal,evaluation sample (= calibration set of lag arms for the next year),2023,12,874,AmInd x class 1,0,0
+Income|cpi_dh,2014 calibration split,2014,12,253,AmInd x class 1,0,1
+Income|cpi_dh,evaluation sample (= calibration set of lag arms for the next year),2014,12,225,AmInd x class 1,0,1
+Income|cpi_dh,evaluation sample (= calibration set of lag arms for the next year),2015,12,400,AmInd x class 1,0,0
+Income|cpi_dh,evaluation sample (= calibration set of lag arms for the next year),2016,12,464,AmInd x class 1,0,0
+Income|cpi_dh,evaluation sample (= calibration set of lag arms for the next year),2017,12,463,AmInd x class 1,0,0
+Income|cpi_dh,evaluation sample (= calibration set of lag arms for the next year),2018,12,422,AmInd x class 1,0,0
+Income|cpi_dh,evaluation sample (= calibration set of lag arms for the next year),2019,12,446,AmInd x class 1,0,0
+Income|cpi_dh,evaluation sample (= calibration set of lag arms for the next year),2021,12,645,AmInd x class 1,0,0
+Income|cpi_dh,evaluation sample (= calibration set of lag arms for the next year),2022,12,627,AmInd x class 1,0,0
+Income|cpi_dh,evaluation sample (= calibration set of lag arms for the next year),2023,12,589,AmInd x class 1,0,0
+PublicCoverage|nominal,2014 calibration split,2014,12,907,AmInd x class 1,0,0
+PublicCoverage|nominal,evaluation sample (= calibration set of lag arms for the next year),2014,12,867,AmInd x class 1,0,0
+PublicCoverage|nominal,evaluation sample (= calibration set of lag arms for the next year),2015,12,1393,AmInd x class 1,0,0
+PublicCoverage|nominal,evaluation sample (= calibration set of lag arms for the next year),2016,12,1476,AmInd x class 1,0,0
+PublicCoverage|nominal,evaluation sample (= calibration set of lag arms for the next year),2017,12,1529,AmInd x class 1,0,0
+PublicCoverage|nominal,evaluation sample (= calibration set of lag arms for the next year),2018,12,1480,AmInd x class 1,0,0
+PublicCoverage|nominal,evaluation sample (= calibration set of lag arms for the next year),2019,12,1459,AmInd x class 1,0,0
+PublicCoverage|nominal,evaluation sample (= calibration set of lag arms for the next year),2021,12,1693,AmInd x class 1,0,0
+PublicCoverage|nominal,evaluation sample (= calibration set of lag arms for the next year),2022,12,1972,AmInd x class 1,0,0
+PublicCoverage|nominal,evaluation sample (= calibration set of lag arms for the next year),2023,12,2045,AmInd x class 1,0,0
+Employment|nominal,2014 calibration split,2014,12,571,AmInd x class 1,0,0
+Employment|nominal,evaluation sample (= calibration set of lag arms for the next year),2014,12,586,AmInd x class 1,0,0
+Employment|nominal,evaluation sample (= calibration set of lag arms for the next year),2015,12,908,AmInd x class 1,0,0
+Employment|nominal,evaluation sample (= calibration set of lag arms for the next year),2016,12,891,AmInd x class 1,0,0
+Employment|nominal,evaluation sample (= calibration set of lag arms for the next year),2017,12,970,AmInd x class 1,0,0
+Employment|nominal,evaluation sample (= calibration set of lag arms for the next year),2018,12,958,AmInd x class 1,0,0
+Employment|nominal,evaluation sample (= calibration set of lag arms for the next year),2019,12,900,AmInd x class 1,0,0
+Employment|nominal,evaluation sample (= calibration set of lag arms for the next year),2021,12,1186,AmInd x class 1,0,0
+Employment|nominal,evaluation sample (= calibration set of lag arms for the next year),2022,12,1212,AmInd x class 1,0,0
+Employment|nominal,evaluation sample (= calibration set of lag arms for the next year),2023,12,1275,AmInd x class 1,0,0

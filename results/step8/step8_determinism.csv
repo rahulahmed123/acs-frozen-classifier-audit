@@ -1,0 +1,3 @@
+Scenario,Year,max_abs_prob_diff,q_marg_diff,q_cls_diff,Cov_Y1_marg_diff
+Income|nominal,2018,0.0,0.0,0.0,0.0
+Income|nominal,2023,0.0,0.0,0.0,0.0
