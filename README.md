@@ -1,4 +1,5 @@
 # Auditing a frozen classifier under temporal shift on ACS data
+[![DOI](https://zenodo.org)](https://doi.org)
 
 Code for the paper "Auditing a frozen classifier under temporal shift on ACS data:
 conformal coverage, calibration and subgroup failure, 2014–2023".
